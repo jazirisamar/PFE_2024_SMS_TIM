@@ -1,0 +1,22 @@
+package tn.pfe.service;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import org.springframework.stereotype.Service;
+import tn.pfe.model.Projet;
+import tn.pfe.repository.ProjetRepository;
+
+@Service
+public class ProjetService {
+
+    @Autowired
+    private ProjetRepository projetRepository;
+
+    public Projet findById(String id) {
+        return projetRepository.findById(id).get();
+    }
+
+    public Projet addProjet(Projet projet) {
+        return userRepo.save(projet);
+    }
+    }

@@ -1,0 +1,57 @@
+.ticket-list-card {
+    border: 1px solid #c34dcb;
+    border-radius: 10px;
+    transition: box-shadow 0.3s ease; /* Ajoute une transition d'ombre pour un effet de survol */
+  }
+  
+  .ticket-list-card:hover {
+    box-shadow: 0px 0px 15px rgba(111, 13, 129, 0.1); /* Ajoute une ombre au survol */
+  }
+  
+  .ticket-list-card .card-header {
+    background-color: #007bff;
+    color: rgb(233, 95, 228);
+  }
+  
+  .ticket-list-card .list-group-item:hover {
+    background-color: #dc23f9;
+    filter: hue-rotate(5deg); /* Ajoute une légère modification de la teinte */
+    transition: background-color 0.3s ease, filter 0.3s ease; /* Ajoute une transition de couleur de fond et de teinte */
+  }
+  
+  
+  .ticket-list-card .list-group-item:hover {
+    background-color: #cd63ea;
+    animation: shake 0.5s; /* Ajoute une animation de secousse au survol */
+  }
+  
+  @keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(5px); }
+    50% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+    100% { transform: translateX(0); }
+  }
+  .create-button {
+    width: 150px;
+    height: 40px;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+    border: none;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+  .backlog-header {
+    cursor: pointer;
+    background: randomColor();
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1.25rem;
+  }
+  

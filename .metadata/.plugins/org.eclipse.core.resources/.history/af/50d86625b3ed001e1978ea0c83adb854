@@ -1,0 +1,37 @@
+package tn.pfe.model;
+
+import java.util.Date;
+import org.springframework.data.annotation.Id;
+
+import org.springframework.data.mongodb.core.mapping.Document;
+@Document(collection = "Projets")
+public class Projet {
+@Id
+	private String id;
+    private String nomProjet;
+    private String cleProjet;
+    private String type;
+
+
+	public String getNomProjet() {
+		return nomProjet;
+	}
+	public void setNomProjet(String nomProjet) {
+		this.nomProjet = nomProjet;
+	}
+	public String getCleProjet() {
+		return cleProjet;
+	}
+	public void setCleProjet(String cleProjet) {
+		this.cleProjet = cleProjet;
+	}
+	public String getType() {
+		return type;
+	}
+	public void setType(String type) {
+		this.type = type;
+	}
+
+	
+}
+

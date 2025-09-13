@@ -1,0 +1,47 @@
+/* Inscription.css */
+
+.card-description {
+    font-weight: bold;
+    font-size: 1.1rem;
+  }
+  
+  .form-control-custom {
+    border: 2px solid #ced4da;
+    border-radius: 0.25rem;
+    padding: 0.75rem 1rem;
+    transition: border-color 0.3s;
+  }
+  
+  .form-control-custom:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+  }
+  
+  .btn-fill {
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.25rem;
+  }
+  
+  .error-text {
+    color: red;
+    font-size: 0.875rem;
+    margin-top: 0.5rem;
+  }
+  
+  .shadow-lg {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  }
+  .card-header {
+    background: linear-gradient(135deg,#1a5fdc 0%, #5a0dbb 50%,#fabf35 100%);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 15px 20px;
+    transition: background 0.3s, box-shadow 0.3s;
+  }
+  
+  .card-header:hover {
+    background: linear-gradient(135deg,  #cb11cb 0%, #6a11cb 50%, #2575fc 100%);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  }

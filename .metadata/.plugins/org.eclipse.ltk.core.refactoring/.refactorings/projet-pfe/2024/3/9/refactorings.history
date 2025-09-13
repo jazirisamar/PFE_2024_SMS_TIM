@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring accessors="true" comment="Delete element from project &apos;projet-pfe&apos;&#x0D;&#x0A;- Original project: &apos;projet-pfe&apos;&#x0D;&#x0A;- Original element: &apos;projet-pfe/src/main/java/tn.pfe.controller&apos;" description="Delete element" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;tn.pfe.controller" elements="1" flags="589830" id="org.eclipse.jdt.ui.delete" resources="0" stamp="1709320165483" subPackages="false" version="1.0"/>
+</session>
